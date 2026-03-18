@@ -1,0 +1,9 @@
+RewriteEngine on
+
+# Agar URL /api bilan boshlansa, uni api/web ichiga yo'naltiradi
+RewriteCond %{REQUEST_URI} ^/api
+RewriteRule ^api/(.*)$ api/web/$1 [L]
+
+# Qolgan barcha so'rovlar frontendga ketadi
+RewriteCond %{REQUEST_URI} !^/(backend|api)
+RewriteRule ^(.*)$ frontend/web/$1 [L]

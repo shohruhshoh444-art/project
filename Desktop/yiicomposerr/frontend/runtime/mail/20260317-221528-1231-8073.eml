@@ -1,0 +1,50 @@
+From: My Application robot <support@example.com>
+To: azizzzz@gmail.com
+Subject: Account registration at My Application
+MIME-Version: 1.0
+Date: Tue, 17 Mar 2026 22:15:28 +0100
+Message-ID: <3f76fb6def5a49b3a7d5ac62eed99d95@example.com>
+Content-Type: multipart/alternative; boundary=5NB--DTB
+
+--5NB--DTB
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hello jone,
+
+Follow the link below to verify your email:
+
+http://fr=
+ontend.loc/index.php?r=3Dsite%2Fverify-email&token=3DIvYi3FXQe5Bh7awyccBl3O=
+bBBXAj-lGx_1773782128
+--5NB--DTB
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org=
+/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns=3D"http://www.w3.org/1999/=
+xhtml">
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/ht=
+ml; charset=3DUTF-8" />
+    <title></title>
+    </head>
+<body>
+    =
+    <div class=3D"verify-email">
+    <p>Hello jone,</p>
+
+    <p>Follo=
+w the link below to verify your email:</p>
+
+    <p><a href=3D"http://fr=
+ontend.loc/index.php?r=3Dsite%2Fverify-email&amp;token=3DIvYi3FXQe5Bh7awycc=
+Bl3ObBBXAj-lGx_1773782128">http://frontend.loc/index.php?r=3Dsite%2Fverify-=
+email&amp;token=3DIvYi3FXQe5Bh7awyccBl3ObBBXAj-lGx_1773782128</a></p>
+</d=
+iv>
+    </body>
+</html>
+
+--5NB--DTB--
